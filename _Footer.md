@@ -1,0 +1,1 @@
+CraftLand MCP was created by RezaResduy ([@RezaAbangkuy](https://github.com/RezaAbangkuy)) and is made by the Craftland community. Apache 2.0. Not affiliated with Garena. [Report an issue](https://github.com/RezaAbangkuy/CraftLand-MCP/issues)
